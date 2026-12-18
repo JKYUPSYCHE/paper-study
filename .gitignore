@@ -6,3 +6,6 @@ __pycache__/
 
 # 논문 PDF
 *.pdf
+
+# 구현용 데이터
+data/
