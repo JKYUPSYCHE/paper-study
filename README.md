@@ -4,5 +4,5 @@
 
 | 제목 | 인용 | 레포 |
 | --- | --- | --- |
-| [XGBoost: A Scalable Tree Boosting System](https://arxiv.org/abs/1603.02754) | Chen, T., & Guestrin, C. (2016). KDD. | [이동](./2016-xgboost/) |
-| [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html) | Guo, C., Pleiss, G., Sun, Y., & Weinberger, K. Q. (2017). ICML. | [이동](./2017-neural-network-calibration/) |
+| [XGBoost: A Scalable Tree Boosting System](https://arxiv.org/abs/1603.02754) | Chen, T., & Guestrin, C. (2016). KDD. | [이동](./xgboost-chen-2016/) |
+| [On Calibration of Modern Neural Networks](https://proceedings.mlr.press/v70/guo17a.html) | Guo, C., Pleiss, G., Sun, Y., & Weinberger, K. Q. (2017). ICML. | [이동](./calibration-guo-2017/) |
